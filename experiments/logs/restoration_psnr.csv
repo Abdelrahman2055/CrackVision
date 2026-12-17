@@ -1,0 +1,265 @@
+noise,level,filter,mse_mean,mse_std,psnr_mean,psnr_std
+gaussian,0.02,unprocessed,26.029,0.075,33.976,0.012
+gaussian,0.02,mean,241.277,164.428,25.488,3.621
+gaussian,0.02,gaussian,236.135,165.556,25.613,3.66
+gaussian,0.02,median,233.058,151.374,25.578,3.551
+gaussian,0.02,geometric,246.434,170.441,25.42,3.652
+gaussian,0.02,harmonic,271.654,201.514,25.111,3.787
+gaussian,0.02,contraharmonic,306.904,247.693,24.721,3.935
+gaussian,0.02,min,1361.915,967.171,17.878,3.325
+gaussian,0.02,max,1449.323,952.608,17.537,3.303
+gaussian,0.02,midpoint,336.869,241.418,24.067,3.622
+gaussian,0.02,alpha_trimmed,228.92,152.837,25.695,3.602
+gaussian,0.02,mean 5x5,452.9,345.966,22.927,3.874
+gaussian,0.02,gaussian k=5,257.679,182.048,25.249,3.685
+gaussian,0.02,median 5x5,446.399,338.569,22.994,3.881
+gaussian,0.02,mean 7x7,551.701,431.886,22.109,3.95
+gaussian,0.02,gaussian k=7,363.198,269.432,23.83,3.798
+gaussian,0.02,median 7x7,548.452,432.331,22.15,3.96
+gaussian,0.02,DFT gaussian D0=60,349.141,256.761,23.982,3.762
+gaussian,0.02,DFT gaussian D0=90,210.166,145.188,26.086,3.601
+gaussian,0.02,DFT gaussian D0=120,126.273,82.681,28.181,3.384
+gaussian,0.02,DFT ideal D0=90,361.842,269.883,23.869,3.806
+gaussian,0.02,DFT butterworth D0=90,268.449,191.901,25.094,3.714
+gaussian,0.05,unprocessed,161.828,0.791,26.04,0.021
+gaussian,0.05,mean,256.808,164.652,25.009,3.179
+gaussian,0.05,gaussian,247.886,165.88,25.23,3.291
+gaussian,0.05,median,261.859,154.194,24.778,2.919
+gaussian,0.05,geometric,264.602,172.821,24.904,3.213
+gaussian,0.05,harmonic,300.105,213.778,24.482,3.37
+gaussian,0.05,contraharmonic,337.468,258.21,24.076,3.489
+gaussian,0.05,min,1723.01,972.458,16.381,2.357
+gaussian,0.05,max,1785.535,948.259,16.188,2.321
+gaussian,0.05,midpoint,352.122,235.636,23.638,3.11
+gaussian,0.05,alpha_trimmed,247.591,154.131,25.125,3.114
+gaussian,0.05,mean 5x5,458.593,346.18,22.813,3.742
+gaussian,0.05,gaussian k=5,268.294,182.372,24.925,3.363
+gaussian,0.05,median 5x5,455.923,338.536,22.804,3.673
+gaussian,0.05,mean 7x7,554.672,432.069,22.058,3.886
+gaussian,0.05,gaussian k=7,369.071,269.754,23.692,3.642
+gaussian,0.05,median 7x7,552.345,431.631,22.073,3.856
+gaussian,0.05,DFT gaussian D0=60,355.371,257.074,23.831,3.597
+gaussian,0.05,DFT gaussian D0=90,223.777,145.52,25.608,3.163
+gaussian,0.05,DFT gaussian D0=120,150.005,82.978,27.039,2.548
+gaussian,0.05,DFT ideal D0=90,375.025,269.87,23.563,3.49
+gaussian,0.05,DFT butterworth D0=90,279.125,192.162,24.777,3.398
+gaussian,0.1,unprocessed,640.306,7.967,20.067,0.054
+gaussian,0.1,mean,311.937,165.436,23.786,2.378
+gaussian,0.1,gaussian,289.833,167.096,24.209,2.58
+gaussian,0.1,median,353.128,161.95,23.094,2.036
+gaussian,0.1,geometric,339.096,186.824,23.453,2.42
+gaussian,0.1,harmonic,446.536,291.868,22.431,2.676
+gaussian,0.1,contraharmonic,467.004,294.497,22.186,2.597
+gaussian,0.1,min,2976.667,971.804,13.591,1.31
+gaussian,0.1,max,2928.922,902.035,13.643,1.254
+gaussian,0.1,midpoint,430.589,225.441,22.327,2.206
+gaussian,0.1,alpha_trimmed,309.277,157.11,23.779,2.288
+gaussian,0.1,mean 5x5,478.981,346.865,22.459,3.392
+gaussian,0.1,gaussian k=5,306.167,183.566,24.035,2.711
+gaussian,0.1,median 5x5,490.15,340.45,22.255,3.194
+gaussian,0.1,mean 7x7,565.469,432.676,21.887,3.693
+gaussian,0.1,gaussian k=7,390.23,270.984,23.264,3.249
+gaussian,0.1,median 7x7,569.231,430.88,21.806,3.571
+gaussian,0.1,DFT gaussian D0=60,377.844,258.38,23.37,3.186
+gaussian,0.1,DFT gaussian D0=90,272.277,146.726,24.383,2.379
+gaussian,0.1,DFT gaussian D0=120,234.171,83.818,24.69,1.515
+gaussian,0.1,DFT ideal D0=90,421.596,269.627,22.727,2.838
+gaussian,0.1,DFT butterworth D0=90,317.188,193.123,23.904,2.75
+salt_pepper,0.01,unprocessed,180.811,8.112,25.563,0.192
+salt_pepper,0.01,mean,260.365,165.934,24.925,3.124
+salt_pepper,0.01,gaussian,251.259,167.298,25.15,3.242
+salt_pepper,0.01,median,229.237,152.946,25.753,3.768
+salt_pepper,0.01,geometric,457.495,162.094,21.771,1.475
+salt_pepper,0.01,harmonic,1225.168,189.126,17.297,0.658
+salt_pepper,0.01,contraharmonic,351.701,270.915,23.936,3.606
+salt_pepper,0.01,min,2301.108,878.862,14.779,1.523
+salt_pepper,0.01,max,1844.587,1006.798,16.108,2.493
+salt_pepper,0.01,midpoint,596.036,208.111,20.598,1.374
+salt_pepper,0.01,alpha_trimmed,228.823,154.753,25.745,3.704
+salt_pepper,0.01,mean 5x5,460.44,346.722,22.785,3.719
+salt_pepper,0.01,gaussian k=5,271.457,183.738,24.854,3.32
+salt_pepper,0.01,median 5x5,445.663,339.39,23.022,3.928
+salt_pepper,0.01,mean 7x7,555.945,432.309,22.041,3.872
+salt_pepper,0.01,gaussian k=7,371.456,270.836,23.652,3.616
+salt_pepper,0.01,median 7x7,548.526,432.916,22.158,3.981
+salt_pepper,0.01,DFT gaussian D0=60,357.895,258.254,23.788,3.569
+salt_pepper,0.01,DFT gaussian D0=90,227.457,147.019,25.514,3.11
+salt_pepper,0.01,DFT gaussian D0=120,155.01,84.568,26.866,2.475
+salt_pepper,0.01,DFT ideal D0=90,377.081,270.167,23.52,3.449
+salt_pepper,0.01,DFT butterworth D0=90,282.006,193.376,24.714,3.356
+salt_pepper,0.03,unprocessed,545.851,23.038,20.764,0.181
+salt_pepper,0.03,mean,305.637,169.486,23.934,2.5
+salt_pepper,0.03,gaussian,287.092,171.289,24.304,2.687
+salt_pepper,0.03,median,234.353,156.904,25.654,3.757
+salt_pepper,0.03,geometric,894.832,169.663,18.685,0.799
+salt_pepper,0.03,harmonic,3059.644,393.003,13.308,0.552
+salt_pepper,0.03,contraharmonic,457.446,324.696,22.541,3.157
+salt_pepper,0.03,min,4225.364,818.443,11.945,0.803
+salt_pepper,0.03,max,2712.393,1122.956,14.144,1.796
+salt_pepper,0.03,midpoint,1045.846,163.107,17.981,0.623
+salt_pepper,0.03,alpha_trimmed,241.336,159.32,25.407,3.471
+salt_pepper,0.03,mean 5x5,478.501,348.6,22.483,3.433
+salt_pepper,0.03,gaussian k=5,304.086,187.564,24.114,2.807
+salt_pepper,0.03,median 5x5,447.784,341.341,23.002,3.928
+salt_pepper,0.03,mean 7x7,566.344,433.289,21.884,3.702
+salt_pepper,0.03,gaussian k=7,391.109,274.045,23.278,3.297
+salt_pepper,0.03,median 7x7,549.69,433.902,22.149,3.982
+salt_pepper,0.03,DFT gaussian D0=60,378.707,261.689,23.386,3.237
+salt_pepper,0.03,DFT gaussian D0=90,268.378,151.2,24.505,2.5
+salt_pepper,0.03,DFT gaussian D0=120,222.987,89.125,24.963,1.687
+salt_pepper,0.03,DFT ideal D0=90,413.676,270.844,22.858,2.932
+salt_pepper,0.03,DFT butterworth D0=90,314.284,196.753,23.994,2.846
+salt_pepper,0.06,unprocessed,1090.766,48.988,17.758,0.193
+salt_pepper,0.06,mean,374.962,174.799,22.826,1.992
+salt_pepper,0.06,gaussian,342.418,177.207,23.318,2.208
+salt_pepper,0.06,median,243.082,163.343,25.485,3.728
+salt_pepper,0.06,geometric,1554.897,226.63,16.257,0.626
+salt_pepper,0.06,harmonic,5549.382,765.053,10.727,0.594
+salt_pepper,0.06,contraharmonic,625.053,409.243,21.012,2.837
+salt_pepper,0.06,min,6820.248,945.003,9.832,0.596
+salt_pepper,0.06,max,3887.401,1313.502,12.466,1.461
+salt_pepper,0.06,midpoint,1561.168,154.408,16.215,0.413
+salt_pepper,0.06,alpha_trimmed,271.72,166.341,24.66,2.977
+salt_pepper,0.06,mean 5x5,507.306,351.19,22.067,3.103
+salt_pepper,0.06,gaussian k=5,354.628,193.21,23.229,2.345
+salt_pepper,0.06,median 5x5,451.249,344.391,22.969,3.927
+salt_pepper,0.06,mean 7x7,583.731,434.663,21.642,3.465
+salt_pepper,0.06,gaussian k=7,422.278,278.661,22.775,2.945
+salt_pepper,0.06,median 7x7,551.479,435.322,22.134,3.979
+salt_pepper,0.06,DFT gaussian D0=60,411.603,266.582,22.85,2.878
+salt_pepper,0.06,DFT gaussian D0=90,331.306,157.424,23.373,2.006
+salt_pepper,0.06,DFT gaussian D0=120,326.26,96.182,23.162,1.217
+salt_pepper,0.06,DFT ideal D0=90,470.145,271.745,22.066,2.454
+salt_pepper,0.06,DFT butterworth D0=90,364.314,201.648,23.131,2.38
+speckle,0.05,unprocessed,60.347,8.768,30.368,0.63
+speckle,0.05,mean,245.397,164.283,25.339,3.453
+speckle,0.05,gaussian,239.325,165.565,25.494,3.521
+speckle,0.05,median,240.823,151.318,25.315,3.287
+speckle,0.05,geometric,250.665,170.294,25.27,3.482
+speckle,0.05,harmonic,275.853,200.805,24.961,3.612
+speckle,0.05,contraharmonic,313.751,248.876,24.542,3.767
+speckle,0.05,min,1413.161,942.814,17.525,2.91
+speckle,0.05,max,1571.507,955.975,16.976,2.834
+speckle,0.05,midpoint,341.511,239.707,23.921,3.423
+speckle,0.05,alpha_trimmed,233.957,152.832,25.515,3.412
+speckle,0.05,mean 5x5,454.447,345.98,22.892,3.828
+speckle,0.05,gaussian k=5,260.591,182.087,25.148,3.566
+speckle,0.05,median 5x5,449.037,338.003,22.933,3.805
+speckle,0.05,mean 7x7,552.526,431.949,22.093,3.928
+speckle,0.05,gaussian k=7,364.873,269.562,23.788,3.743
+speckle,0.05,median 7x7,549.766,431.788,22.123,3.924
+speckle,0.05,DFT gaussian D0=60,350.92,256.896,23.935,3.704
+speckle,0.05,DFT gaussian D0=90,213.843,145.172,25.937,3.434
+speckle,0.05,DFT gaussian D0=120,132.504,82.398,27.811,3.034
+speckle,0.05,DFT ideal D0=90,365.183,269.544,23.776,3.688
+speckle,0.05,DFT butterworth D0=90,271.331,191.876,24.997,3.598
+speckle,0.1,unprocessed,238.155,34.565,24.406,0.631
+speckle,0.1,mean,266.389,163.833,24.732,2.922
+speckle,0.1,gaussian,255.527,165.67,24.996,3.066
+speckle,0.1,median,278.116,153.584,24.379,2.608
+speckle,0.1,geometric,273.952,170.961,24.626,2.94
+speckle,0.1,harmonic,305.505,204.543,24.239,3.053
+speckle,0.1,contraharmonic,352.386,257.067,23.737,3.201
+speckle,0.1,min,1794.209,876.297,16.027,1.943
+speckle,0.1,max,2073.929,946.708,15.37,1.914
+speckle,0.1,midpoint,369.195,233.756,23.29,2.814
+speckle,0.1,alpha_trimmed,258.3,153.336,24.817,2.842
+speckle,0.1,mean 5x5,462.32,346.072,22.734,3.64
+speckle,0.1,gaussian k=5,275.243,182.25,24.721,3.159
+speckle,0.1,median 5x5,463.005,337.824,22.668,3.525
+speckle,0.1,mean 7x7,556.758,432.172,22.02,3.833
+speckle,0.1,gaussian k=7,373.246,270.029,23.593,3.527
+speckle,0.1,median 7x7,556.715,430.864,22.001,3.776
+speckle,0.1,DFT gaussian D0=60,359.808,257.384,23.725,3.476
+speckle,0.1,DFT gaussian D0=90,232.498,145.155,25.327,2.911
+speckle,0.1,DFT gaussian D0=120,164.407,81.593,26.482,2.181
+speckle,0.1,DFT ideal D0=90,382.523,268.473,23.381,3.284
+speckle,0.1,DFT butterworth D0=90,285.97,191.859,24.579,3.196
+speckle,0.2,unprocessed,912.499,129.791,18.57,0.618
+speckle,0.2,mean,347.748,162.18,23.156,1.999
+speckle,0.2,gaussian,318.966,166.248,23.637,2.228
+speckle,0.2,median,410.054,158.734,22.303,1.651
+speckle,0.2,geometric,378.733,174.153,22.766,1.943
+speckle,0.2,harmonic,468.149,218.374,21.838,1.905
+speckle,0.2,contraharmonic,523.942,275.33,21.439,2.084
+speckle,0.2,min,3425.297,706.102,12.865,0.845
+speckle,0.2,max,3655.597,822.699,12.597,0.916
+speckle,0.2,midpoint,490.458,225.053,21.619,1.864
+speckle,0.2,alpha_trimmed,347.854,153.162,23.111,1.898
+speckle,0.2,mean 5x5,493.622,346.58,22.219,3.159
+speckle,0.2,gaussian k=5,332.805,183.056,23.52,2.372
+speckle,0.2,median 5x5,516.302,342.021,21.895,2.912
+speckle,0.2,mean 7x7,574.076,433.171,21.756,3.545
+speckle,0.2,gaussian k=7,406.8,272.138,22.968,3.001
+speckle,0.2,median 7x7,586.739,434.08,21.586,3.378
+speckle,0.2,DFT gaussian D0=60,395.378,259.566,23.054,2.931
+speckle,0.2,DFT gaussian D0=90,305.312,145.268,23.731,2.013
+speckle,0.2,DFT gaussian D0=120,287.497,79.492,23.694,1.154
+speckle,0.2,DFT ideal D0=90,449.421,264.204,22.283,2.487
+speckle,0.2,DFT butterworth D0=90,343.287,191.957,23.405,2.41
+poisson,0.005,unprocessed,191.429,16.216,25.326,0.369
+poisson,0.005,mean,260.376,163.92,24.896,3.064
+poisson,0.005,gaussian,250.734,165.457,25.135,3.19
+poisson,0.005,median,268.209,153.277,24.607,2.769
+poisson,0.005,geometric,267.416,171.134,24.801,3.092
+poisson,0.005,harmonic,298.689,206.127,24.423,3.223
+poisson,0.005,contraharmonic,343.131,256.748,23.931,3.351
+poisson,0.005,min,1727.471,923.049,16.292,2.178
+poisson,0.005,max,1918.517,943.283,15.781,2.092
+poisson,0.005,midpoint,358.837,234.517,23.491,2.975
+poisson,0.005,alpha_trimmed,251.612,153.336,24.999,2.99
+poisson,0.005,mean 5x5,459.974,345.903,22.781,3.699
+poisson,0.005,gaussian k=5,270.881,182.015,24.842,3.273
+poisson,0.005,median 5x5,458.924,338.21,22.744,3.603
+poisson,0.005,mean 7x7,555.449,431.89,22.042,3.863
+poisson,0.005,gaussian k=7,370.604,269.647,23.653,3.594
+poisson,0.005,median 7x7,554.026,431.034,22.042,3.819
+poisson,0.005,DFT gaussian D0=60,357.001,256.982,23.789,3.546
+poisson,0.005,DFT gaussian D0=90,227.049,144.981,25.492,3.048
+poisson,0.005,DFT gaussian D0=120,155.493,81.775,26.804,2.37
+poisson,0.005,DFT ideal D0=90,377.909,268.949,23.486,3.396
+poisson,0.005,DFT butterworth D0=90,281.681,191.741,24.696,3.309
+poisson,0.02,unprocessed,745.548,62.282,19.421,0.364
+poisson,0.02,mean,325.554,162.691,23.522,2.194
+poisson,0.02,gaussian,300.837,165.547,23.97,2.408
+poisson,0.02,median,377.532,157.713,22.719,1.815
+poisson,0.02,geometric,346.308,175.293,23.259,2.197
+poisson,0.02,harmonic,419.132,229.001,22.484,2.279
+poisson,0.02,contraharmonic,493.106,282.321,21.806,2.307
+poisson,0.02,min,2985.28,817.774,13.52,1.096
+poisson,0.02,max,3354.018,836.431,12.992,1.01
+poisson,0.02,midpoint,452.798,222.735,22.035,2.034
+poisson,0.02,alpha_trimmed,324.579,153.781,23.486,2.09
+poisson,0.02,mean 5x5,484.436,345.804,22.358,3.281
+poisson,0.02,gaussian k=5,316.232,182.262,23.82,2.547
+poisson,0.02,median 5x5,502.788,339.304,22.061,3.02
+poisson,0.02,mean 7x7,568.58,432.05,21.832,3.623
+poisson,0.02,gaussian k=7,396.417,270.576,23.141,3.131
+poisson,0.02,median 7x7,578.445,430.207,21.671,3.432
+poisson,0.02,DFT gaussian D0=60,384.407,257.991,23.239,3.064
+poisson,0.02,DFT gaussian D0=90,284.781,144.77,24.11,2.197
+poisson,0.02,DFT gaussian D0=120,254.449,79.457,24.267,1.312
+poisson,0.02,DFT ideal D0=90,432.29,266.168,22.537,2.667
+poisson,0.02,DFT butterworth D0=90,327.064,191.569,23.695,2.585
+poisson,0.05,unprocessed,1743.034,126.624,15.729,0.32
+poisson,0.05,mean,446.443,161.501,21.891,1.521
+poisson,0.05,gaussian,395.367,167.057,22.509,1.765
+poisson,0.05,median,589.994,158.161,20.564,1.126
+poisson,0.05,geometric,535.052,188.818,21.086,1.457
+poisson,0.05,harmonic,804.001,296.784,19.327,1.465
+poisson,0.05,contraharmonic,842.128,320.805,19.142,1.514
+poisson,0.05,min,5334.472,698.238,10.893,0.545
+poisson,0.05,max,5466.477,724.922,10.789,0.56
+poisson,0.05,midpoint,606.772,227.059,20.568,1.539
+poisson,0.05,alpha_trimmed,462.483,151.419,21.692,1.382
+poisson,0.05,mean 5x5,531.768,347.056,21.724,2.828
+poisson,0.05,gaussian k=5,402.057,184.015,22.498,1.921
+poisson,0.05,median 5x5,595.894,342.914,21.016,2.401
+poisson,0.05,mean 7x7,595.362,433.778,21.482,3.312
+poisson,0.05,gaussian k=7,446.868,273.7,22.381,2.649
+poisson,0.05,median 7x7,636.133,433.155,21.006,2.931
+poisson,0.05,DFT gaussian D0=60,437.772,261.211,22.429,2.57
+poisson,0.05,DFT gaussian D0=90,393.126,145.719,22.452,1.542
+poisson,0.05,DFT gaussian D0=120,437.188,77.145,21.786,0.741
+poisson,0.05,DFT ideal D0=90,532.673,262.182,21.328,2.026
+poisson,0.05,DFT butterworth D0=90,412.644,192.6,22.401,1.957

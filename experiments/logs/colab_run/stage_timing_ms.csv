@@ -1,0 +1,11 @@
+stage,mean,std,max
+gray,0.22,0.12,1.2
+enhanced,6.08,1.59,11.49
+smoothed,0.38,0.06,0.6
+darkness,32.04,6.51,56.84
+response,229.55,32.05,312.34
+binary,2.18,0.36,3.53
+selected,6.84,1.03,9.48
+widened,3.36,0.66,5.03
+refined,20.79,6.39,36.86
+measurement,11.8,3.62,22.4

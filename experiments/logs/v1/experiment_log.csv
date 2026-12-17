@@ -1,0 +1,301 @@
+run_id,date,author,pipeline,stage,method,parameters,random_seed,processing_time_seconds,development_iou
+DEV-image_001-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,6.589899999198678e-05,0.0502803796873374
+DEV-image_001-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001712779999252234,0.021931871208584267
+DEV-image_001-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0020365319999200437,0.02006883337419565
+DEV-image_002-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.251399991517246e-05,0.025330285969116153
+DEV-image_002-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001483029999462815,0.06789681792504841
+DEV-image_002-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0017705610000575689,0.0495522551053771
+DEV-image_003-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,5.8818000070459675e-05,0.020190772547463303
+DEV-image_003-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00016199399999550224,0.03609410574247042
+DEV-image_003-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.001665993999949933,0.04275616496598072
+DEV-image_004-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.757700005735387e-05,0.12693344685677346
+DEV-image_004-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00012955499994404818,0.04330408425279283
+DEV-image_004-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0018661660000134361,0.03965831062145096
+DEV-image_005-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,5.003499995837046e-05,0.05728983158338447
+DEV-image_005-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001246369999989838,0.030528060445001295
+DEV-image_005-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.001883051000049818,0.030655270655267745
+DEV-image_006-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.388599995763798e-05,0.46541288369981537
+DEV-image_006-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013868799999272596,0.023931084984335063
+DEV-image_006-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016986740000675127,0.025679620507203786
+DEV-image_007-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.555799989702791e-05,0.07254697286010002
+DEV-image_007-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001326090000475233,0.018491404618390436
+DEV-image_007-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0017220490000227073,0.020952762866489165
+DEV-image_008-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.423099997235113e-05,0.04721713512220431
+DEV-image_008-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00012131200003295817,0.017485805844854985
+DEV-image_008-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016092089999801829,0.01603575467125992
+DEV-image_009-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.987999991750257e-05,0.1603760011509855
+DEV-image_009-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00014257500004077883,0.05634050923716768
+DEV-image_009-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.001955359000021417,0.055292952774544296
+DEV-image_010-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,6.83220000610163e-05,0.07385507803735637
+DEV-image_010-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00014427700000396726,0.03169480606303518
+DEV-image_010-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0020388650000313646,0.03726404418088477
+DEV-image_011-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.7937000001875276e-05,0.10323829305131078
+DEV-image_011-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00014104199999565026,0.015151780042773757
+DEV-image_011-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0018998559999090503,0.016959942541867966
+DEV-image_012-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.0366000032699958e-05,0.3220425531912153
+DEV-image_012-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00014083199994274764,0.03308431892054074
+DEV-image_012-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0014891390000002502,0.03606451612902894
+DEV-image_013-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.6925000017618004e-05,0.01569746007722455
+DEV-image_013-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013755700001638616,0.011376649708073705
+DEV-image_013-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.001705263999951967,0.014649577012834137
+DEV-image_014-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,7.678600002236635e-05,0.12413687781570101
+DEV-image_014-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00019780699994953466,0.0863119617989593
+DEV-image_014-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.002047277999963626,0.07380251409868088
+DEV-image_015-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.760599997804093e-05,0.04386760516599892
+DEV-image_015-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00017618399999719259,0.028588802918888087
+DEV-image_015-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.002585662000001321,0.02852367880986565
+DEV-image_016-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,2.7500999976837193e-05,0.05725759440377027
+DEV-image_016-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0003438769999775104,0.018265711460735468
+DEV-image_016-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.002327438999941478,0.021136538956028017
+DEV-image_017-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,5.918900001233851e-05,0.04989262849458127
+DEV-image_017-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001735509999889473,0.01833026546175091
+DEV-image_017-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0021638630000779813,0.021817832872432257
+DEV-image_018-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.1802999930951046e-05,0.04505879422814783
+DEV-image_018-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00015757699998175667,0.04742251898578177
+DEV-image_018-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0022997269999223136,0.05537536708607984
+DEV-image_019-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,5.611500000668457e-05,0.024328253787794643
+DEV-image_019-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00015845799998714938,0.02543964977392577
+DEV-image_019-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0024868079999578185,0.029760692065380293
+DEV-image_020-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.8577999930566875e-05,0.022636804900737093
+DEV-image_020-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.000131027000065842,0.021355302190927638
+DEV-image_020-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.002010903000041253,0.02390886653964387
+DEV-image_021-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.664999994474783e-05,0.04610359309378837
+DEV-image_021-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013978000004044588,0.03152408698526174
+DEV-image_021-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016302409999298106,0.031906693032138625
+DEV-image_022-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.4312000025238376e-05,0.028481127951032092
+DEV-image_022-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00014279499998792744,0.021140661394111068
+DEV-image_022-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0019978130000026795,0.0253798699954436
+DEV-image_023-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.8609000057476806e-05,0.08428821922275329
+DEV-image_023-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001919080000334361,0.03907560751203847
+DEV-image_023-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0015797139999449428,0.03885376203842479
+DEV-image_024-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.6956000030841096e-05,0.08013196672142502
+DEV-image_024-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013272900002903043,0.059844755774322245
+DEV-image_024-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016775520000464894,0.04909145757177405
+DEV-image_025-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,8.588900004724564e-05,0.07837909386580472
+DEV-image_025-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001410520000035831,0.03669842163517593
+DEV-image_025-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0017810580000059417,0.032309685285374354
+DEV-image_026-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,7.458200002474769e-05,0.07322868383124816
+DEV-image_026-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0002018729999235802,0.03651545605542358
+DEV-image_026-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0018183030000500366,0.031127422869592757
+DEV-image_027-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.844800005481375e-05,0.12072753282576981
+DEV-image_027-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00015957000005073496,0.02614226098121916
+DEV-image_027-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0020819600000550054,0.02963573128317503
+DEV-image_028-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.5118000002730696e-05,0.07086993141615276
+DEV-image_028-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00015391099998396385,0.014184675526527449
+DEV-image_028-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.001575439000021106,0.01733064864087266
+DEV-image_029-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,5.3099999945516174e-05,0.08088855441226941
+DEV-image_029-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001526999999441614,0.04927760239969288
+DEV-image_029-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016427799999974013,0.04035490310107663
+DEV-image_030-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,6.75510000291979e-05,0.07090107467619981
+DEV-image_030-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001741519999995944,0.02537626242341295
+DEV-image_030-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0017981429999736065,0.020977910068391753
+DEV-image_031-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.995999998096522e-05,0.10067392762461251
+DEV-image_031-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00017521300003409124,0.03240510525443171
+DEV-image_031-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0020150999999941632,0.028509557323114273
+DEV-image_032-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,7.031500001630775e-05,0.03707334462168597
+DEV-image_032-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00016119199995046074,0.01966388476048806
+DEV-image_032-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.00160624500006179,0.01973770707336151
+DEV-image_033-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.282399993371655e-05,0.02828004266721801
+DEV-image_033-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00016775200003849022,0.022667629819955317
+DEV-image_033-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0024585349999597383,0.020051330101436424
+DEV-image_034-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.6489999931509374e-05,0.40893793535248
+DEV-image_034-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00016438700004073326,0.28142758142753266
+DEV-image_034-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0020980840000675016,0.13022045081809658
+DEV-image_035-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.842299995289068e-05,0.027193359095460008
+DEV-image_035-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00020655100001931714,0.016210794382979794
+DEV-image_035-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0015574709999555125,0.019524990233517007
+DEV-image_036-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.910400002700044e-05,0.032115754108387226
+DEV-image_036-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.000138558000003286,0.019534999466741348
+DEV-image_036-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0017420090000541677,0.02239092216717098
+DEV-image_037-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.729199997655087e-05,0.13482205163982217
+DEV-image_037-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00018803199998274067,0.022685904281136374
+DEV-image_037-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0015117230000214477,0.031021050719515712
+DEV-image_038-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.513800001859636e-05,0.1216744613968246
+DEV-image_038-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.000139269999976932,0.01908128193866249
+DEV-image_038-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016141770000785982,0.0253388389604056
+DEV-image_039-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.747200000565499e-05,0.04399524375742436
+DEV-image_039-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013483300006100762,0.026087342643367442
+DEV-image_039-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016253640000059022,0.026905867814375345
+DEV-image_040-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,7.192800001121213e-05,0.04515238720316973
+DEV-image_040-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001358750000690634,0.024302662951364202
+DEV-image_040-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.001573134999944159,0.02726500615325713
+DEV-image_041-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.679000005580747e-05,0.04740361316442546
+DEV-image_041-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013828800001647323,0.02859107026557431
+DEV-image_041-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0017512019999230688,0.030397815643034735
+DEV-image_042-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.689100001087354e-05,0.038248775090874314
+DEV-image_042-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00017768700001852267,0.021529952068091853
+DEV-image_042-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0018893710000611463,0.024186174892609227
+DEV-image_043-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,5.0064999982168956e-05,0.04530309891957603
+DEV-image_043-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00014069099995595025,0.025762692543351586
+DEV-image_043-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.001646165000011024,0.028210921181633642
+DEV-image_044-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.191799999058276e-05,0.20407769798033254
+DEV-image_044-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00012614999991455988,0.049414066565365095
+DEV-image_044-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.001621366999984275,0.04719652633565724
+DEV-image_045-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.450199994858849e-05,0.13017443374115673
+DEV-image_045-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00012629000002561952,0.03177758256977591
+DEV-image_045-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0018462259999978414,0.035303323668973874
+DEV-image_046-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.341500005011767e-05,0.16102969616220678
+DEV-image_046-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00014574900001207425,0.04075634052119273
+DEV-image_046-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016210179999234242,0.044510720770724675
+DEV-image_047-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.877799997553666e-05,0.16971536148805258
+DEV-image_047-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013836799996624904,0.06691467383231382
+DEV-image_047-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0014982019999933982,0.05592917266343444
+DEV-image_048-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.6318999920913484e-05,0.2523939808479374
+DEV-image_048-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001645770000777702,0.04158584148439303
+DEV-image_048-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0015840510000089125,0.03886208519651302
+DEV-image_049-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,6.49470000553265e-05,0.6839172257123189
+DEV-image_049-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00014307499998267303,0.5497143484946854
+DEV-image_049-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0015836100000115039,0.16250673553003156
+DEV-image_050-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.619399990384409e-05,0.11303973604930675
+DEV-image_050-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00014025100006165303,0.02441354500197604
+DEV-image_050-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0020827920000101585,0.03218362257199588
+DEV-image_051-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.028000000744214e-05,0.3158744808489179
+DEV-image_051-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013784800000848918,0.0712147392107941
+DEV-image_051-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0020126650000520385,0.05585057681742669
+DEV-image_052-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.119699999842851e-05,0.15993259238451232
+DEV-image_052-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0002970870000353898,0.07981347886217623
+DEV-image_052-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0017304819999708343,0.06228768554198342
+DEV-image_053-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.6444999977902626e-05,0.19210322580635245
+DEV-image_053-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00020240499998180894,0.039536894268216334
+DEV-image_053-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0038113800000019182,0.03998556105610149
+DEV-image_054-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.129199999169941e-05,0.34645399193890464
+DEV-image_054-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00020336499994755286,0.32170335800980704
+DEV-image_054-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.00193353700001353,0.17236669623302178
+DEV-image_055-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,2.864299995053443e-05,0.08460400586086156
+DEV-image_055-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013325999998414773,0.08024629113779949
+DEV-image_055-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.004707397000061064,0.08655709934356633
+DEV-image_056-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.5588999910251005e-05,0.1802398780729042
+DEV-image_056-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013502299998435774,0.03621923248091163
+DEV-image_056-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016672969999262932,0.03382416295690415
+DEV-image_057-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.3881000035762554e-05,0.28991101104305245
+DEV-image_057-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00028532900000755035,0.06825692177855716
+DEV-image_057-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0020341079999752765,0.050859365988186904
+DEV-image_058-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,5.823699996199139e-05,0.12977585779535789
+DEV-image_058-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00028966599995783326,0.05009887936716727
+DEV-image_058-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0027431040000465146,0.04182640621513197
+DEV-image_059-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,2.9344000040509854e-05,0.22346726428676825
+DEV-image_059-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00012539900001229398,0.05679177661375631
+DEV-image_059-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0019183339999244708,0.04857634543178499
+DEV-image_060-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.540299996984686e-05,0.16863533079187834
+DEV-image_060-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00016227399999024783,0.10275660051600392
+DEV-image_060-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0018964009999535847,0.07235009255276702
+DEV-image_061-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,5.224799997449736e-05,0.20391622164144152
+DEV-image_061-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013917900002979877,0.11309296051016796
+DEV-image_061-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016322539999009678,0.07981099960993583
+DEV-image_062-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.778199991051224e-05,0.8146172913687263
+DEV-image_062-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00014663999991171295,0.8296566594784959
+DEV-image_062-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0017758190000449758,0.11114459646795116
+DEV-image_063-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,5.452199991395901e-05,0.08661703286724674
+DEV-image_063-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001679329999433321,0.040602175230437874
+DEV-image_063-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0018436920000794998,0.034890493942215176
+DEV-image_064-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.13319999097439e-05,0.11748134448719007
+DEV-image_064-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0002925200000163386,0.06823084994752837
+DEV-image_064-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0017458439999700204,0.05555504072800219
+DEV-image_065-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.845699995963514e-05,0.09604707688369041
+DEV-image_065-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013250999995761958,0.06929429498857248
+DEV-image_065-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.001672995000035371,0.042586690219265526
+DEV-image_066-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.1893000002346525e-05,0.3864344215014575
+DEV-image_066-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0002195599998913167,0.07367565417407626
+DEV-image_066-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016217579999420195,0.0448176571931081
+DEV-image_067-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.349999997226405e-05,0.28997059278741943
+DEV-image_067-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00012571899992508406,0.1378033584524847
+DEV-image_067-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0017843830000856542,0.08367374666001688
+DEV-image_068-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,8.91839999894728e-05,0.11408386043661649
+DEV-image_068-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00022283500004505186,0.11389278429371862
+DEV-image_068-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0018018790000269291,0.07096053278504708
+DEV-image_069-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.2559000032961194e-05,0.13357319541256263
+DEV-image_069-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00012902399998893088,0.038030202087494205
+DEV-image_069-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0023838239999349753,0.03904738278342455
+DEV-image_070-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.82270000045537e-05,0.0936927865250395
+DEV-image_070-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00019898000005014183,0.027373669062483102
+DEV-image_070-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0015993539999499262,0.03057047968230766
+DEV-image_071-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.028499997981271e-05,0.4503706090872537
+DEV-image_071-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00022293500001069333,0.030283886761160988
+DEV-image_071-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.001540204999969319,0.0326879283480575
+DEV-image_072-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.3379999990756914e-05,0.052554467950735394
+DEV-image_072-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00015448199997081247,0.039961872560829455
+DEV-image_072-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.001772203999962585,0.04590828106313354
+DEV-image_073-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,6.527899995489861e-05,0.06850225320461653
+DEV-image_073-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00029418300005090714,0.060054357294674024
+DEV-image_073-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0019091400000661451,0.05045369068701272
+DEV-image_074-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.29189999774826e-05,0.39531249999952484
+DEV-image_074-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00020587900007740245,0.03464160135148068
+DEV-image_074-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0022395070000129635,0.03626227711503222
+DEV-image_075-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.666500003873807e-05,0.5363002074287454
+DEV-image_075-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00014381599999069294,0.04089427828222362
+DEV-image_075-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016367810000019745,0.05027924706715962
+DEV-image_076-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,2.409600006103574e-05,0.061554104258724575
+DEV-image_076-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013459199999488192,0.05216029749962876
+DEV-image_076-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.001760025999942627,0.05014941864844762
+DEV-image_077-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,2.9375000053732947e-05,0.09389966555182691
+DEV-image_077-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00012244399999872257,0.058371426731903625
+DEV-image_077-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.001518372999953499,0.05535927527279758
+DEV-image_078-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.194800001438125e-05,0.08373793506870907
+DEV-image_078-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00012076199993771297,0.03534061402168595
+DEV-image_078-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0019710830000576607,0.030917883912650733
+DEV-image_079-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.2307999958902656e-05,0.22095798412598047
+DEV-image_079-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001350129999764249,0.037736429340301574
+DEV-image_079-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016462050000427553,0.050917665847352946
+DEV-image_080-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.236800000649964e-05,0.055977346411118324
+DEV-image_080-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001258200001075238,0.02656560521328959
+DEV-image_080-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0018191049999813913,0.025522972585726857
+DEV-image_081-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.3971999982895795e-05,0.13998935442161053
+DEV-image_081-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001768959999708386,0.03870446114334265
+DEV-image_081-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0019240620000573472,0.03644668158090553
+DEV-image_082-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.494300005968398e-05,0.05106210803153912
+DEV-image_082-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00020644999995056423,0.01197594118957345
+DEV-image_082-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0019657349999988583,0.013034825870645469
+DEV-image_083-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.516300000683259e-05,0.1345221562396048
+DEV-image_083-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00012669099999129685,0.11562219924163283
+DEV-image_083-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0019483689999333365,0.10289758973579742
+DEV-image_084-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.271000002769142e-05,0.11264220477481565
+DEV-image_084-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013215899991791957,0.017679849589338145
+DEV-image_084-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0019389850000379738,0.020887871352601783
+DEV-image_085-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,2.5568000069142727e-05,0.055274225388354956
+DEV-image_085-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00012651099996219273,0.011517602313645098
+DEV-image_085-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0021051149999493646,0.014443544806329874
+DEV-image_086-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.335999997489125e-05,0.07053874116731179
+DEV-image_086-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00012392599990107556,0.018130709768094465
+DEV-image_086-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0023346200000560202,0.02059206558695073
+DEV-image_087-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.5191999927519646e-05,0.15060685583070557
+DEV-image_087-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013209899998400942,0.061921334843130796
+DEV-image_087-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0018250639999450868,0.04531646830336759
+DEV-image_088-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.638500004399248e-05,0.2214822642712856
+DEV-image_088-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00012566899999910675,0.110636920178939
+DEV-image_088-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0018713529999558887,0.06347317266685977
+DEV-image_089-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.2749000069998147e-05,0.12509431115116176
+DEV-image_089-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013673600005859043,0.06352982189912093
+DEV-image_089-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016330450000623387,0.07073221717563886
+DEV-image_090-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.3054999991909426e-05,0.0538315753201702
+DEV-image_090-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001845269999876109,0.04819405075643097
+DEV-image_090-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0022132470000997273,0.048882067577256584
+DEV-image_091-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.614900001342903e-05,0.41424342677970705
+DEV-image_091-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001800210000055813,0.03339129241117008
+DEV-image_091-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0024456259999396934,0.03688132487097103
+DEV-image_092-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.670499995678256e-05,0.6501309390193414
+DEV-image_092-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013302000002113346,0.28519382104334445
+DEV-image_092-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.001854929000046468,0.07689815314827893
+DEV-image_093-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.370100000665843e-05,0.11648820684889513
+DEV-image_093-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00028745199995228177,0.06190105865234672
+DEV-image_093-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0019556400000055874,0.050993324217803344
+DEV-image_094-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,2.3756000018693157e-05,0.0715008086299346
+DEV-image_094-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001312069999812593,0.10264317469046619
+DEV-image_094-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0015416879999747835,0.085774907437143
+DEV-image_095-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.1155999977272586e-05,0.34300955216431833
+DEV-image_095-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001571660000081465,0.06006036684466589
+DEV-image_095-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0015210560000014084,0.054758459099985564
+DEV-image_096-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,4.703100000824634e-05,0.1518900343640002
+DEV-image_096-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001346520000424789,0.05170493193087098
+DEV-image_096-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0015512620000208699,0.07476697736349873
+DEV-image_097-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.0175999995663005e-05,0.32820586543943614
+DEV-image_097-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.0001896960000067338,0.05009611515936787
+DEV-image_097-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0015902100000175778,0.049446172806100454
+DEV-image_098-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.407099995911267e-05,0.20269608643140605
+DEV-image_098-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00012190300003567245,0.14966640190626293
+DEV-image_098-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016041019999875061,0.11278452583559767
+DEV-image_099-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.665500003080524e-05,0.19660894660887568
+DEV-image_099-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00012456800004656543,0.06243686667303982
+DEV-image_099-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0016606959999307946,0.05197503121098108
+DEV-image_100-FIXED,2026-12-16,Project Team,Threshold Study,Segmentation,fixed,"{""threshold"": 127}",42,3.8337999967552605e-05,0.09464455476909829
+DEV-image_100-OTSU,2026-12-16,Project Team,Threshold Study,Segmentation,otsu,{},42,0.00013040600003932923,0.02015071401806783
+DEV-image_100-ADAPTIVE,2026-12-16,Project Team,Threshold Study,Segmentation,adaptive,"{""block_size"": 35, ""offset"": 5}",42,0.0019450839999990421,0.02345040402741418

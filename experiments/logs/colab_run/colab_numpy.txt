@@ -1,0 +1,22 @@
+          operation                     library      border  max_abs_diff exact hand_value code_value  hand_ok
+        rgb_to_gray                cv2.cvtColor        none  0.000000e+00  True      153.0      153.0     True
+    fixed_threshold               cv2.threshold        none  0.000000e+00  True        4.0        4.0     True
+     convolution_2d                cv2.filter2D reflect 101  3.051758e-05 False       60.0       60.0     True
+        mean_filter                    cv2.blur        zero  0.000000e+00  True       50.0       50.0     True
+ histogram_equalize            cv2.equalizeHist        none  0.000000e+00  True      109.0      109.0     True
+      median_filter              cv2.medianBlur   replicate  0.000000e+00  True       60.0       60.0     True
+      alpha_trimmed   np.sort of shifted copies   replicate  6.539481e-06 False     55.714     55.714     True
+               dft2                 np.fft.fft2    periodic  1.140354e-08 False       10.0       10.0     True
+butterworth_lowpass skimage.filters.butterworth    periodic  1.705303e-13 False       50.0       50.0     True
+    sobel_magnitude                   cv2.Sobel reflect 101  6.103516e-05 False     252.98     252.98     True
+     otsu_threshold          cv2.threshold OTSU        none  0.000000e+00  True       10.0       10.0     True
+         hysteresis cv2.connectedComponents (8)        none  0.000000e+00  True        3.0        3.0     True
+           dilation                  cv2.dilate outside = 0  0.000000e+00  True       25.0       25.0     True
+            erosion                   cv2.erode outside = 1  0.000000e+00  True        1.0        1.0     True
+         fill_holes     scipy binary_fill_holes outside = 0  0.000000e+00  True        9.0        9.0     True
+   label_components     cv2.connectedComponents        none  0.000000e+00  True        2.0        2.0     True
+        output size                         NaN         NaN           NaN   NaN        5.0        5.0     True
+                mse                         NaN         NaN           NaN   NaN   16256.25   16256.25     True
+               psnr                         NaN         NaN           NaN   NaN     6.0206     6.0206     True
+                iou                         NaN         NaN           NaN   NaN     0.6667     0.6667     True
+20 of 20 operations verified

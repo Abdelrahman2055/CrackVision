@@ -1,0 +1,21 @@
+operation,library,border,max_abs_diff,tolerance,exact,library_ok,hand_working,hand_value,code_value,hand_ok
+rgb_to_gray,cv2.cvtColor,none,0.0,1.0,True,True,0.299*100 + 0.587*200 + 0.114*50 = 153.0,153.0,153.0,True
+fixed_threshold,cv2.threshold,none,0.0,0.0,True,True,"levels 10..90, T = 45: four pixels are at or below 45",4.0,4.0,True
+convolution_2d,cv2.filter2D,reflect 101,3.0517578125e-05,0.001,False,True,flipped mask: centre = -20 + 80 = 60,60.0,60.0,True
+mean_filter,cv2.blur,zero,0.0,0.0,True,True,(10+20+...+90)/9 = 450/9 = 50,50.0,50.0,True
+histogram_equalize,cv2.equalizeHist,none,0.0,0.0,True,True,"counts 2,3,2,2; level 1 -> (5-2)*255/(9-2) = 109.3",109.0,109.0,True
+median_filter,cv2.medianBlur,replicate,0.0,0.0,True,True,"sorted 10,20,30,40,[60],70,80,90,255",60.0,60.0,True
+alpha_trimmed,np.sort of shifted copies,replicate,6.539481034906203e-06,0.001,False,True,drop 10 and 255: (20+30+40+60+70+80+90)/7 = 55.714,55.714,55.714,True
+dft2,np.fft.fft2,periodic,1.1403542702457675e-08,0.0001,False,True,"F(0,0) = 1+2+3+4 = 10",10.0,10.0,True
+butterworth_lowpass,skimage.filters.butterworth,periodic,1.7053025658242404e-13,1e-06,False,True,"constant image: only D = 0, H(0) = 1, value stays 50",50.0,50.0,True
+sobel_magnitude,cv2.Sobel,reflect 101,6.103515625e-05,0.01,False,True,"gx = 80, gy = 240: sqrt(80^2 + 240^2) = 252.98",252.98,252.98,True
+otsu_threshold,cv2.threshold OTSU,none,0.0,0.0,True,True,levels 10 (x4) and 200 (x5): first best split is T = 10,10.0,10.0,True
+hysteresis,cv2.connectedComponents (8),none,0.0,0.0,True,True,"low 4, high 8: 9,5,5 linked to 9; last 5 is isolated",3.0,3.0,True
+dilation,cv2.dilate,outside = 0,0.0,0.0,True,True,3x3 ring dilated by a 3x3 square covers all 25 pixels,25.0,25.0,True
+erosion,cv2.erode,outside = 1,0.0,0.0,True,True,filled 3x3 square eroded by a 3x3 square leaves its centre,1.0,1.0,True
+fill_holes,scipy binary_fill_holes,outside = 0,0.0,0.0,True,True,ring of 8 pixels plus its 1-pixel hole = 9,9.0,9.0,True
+label_components,cv2.connectedComponents,none,0.0,0.0,True,True,two pixels that do not touch = 2 objects,2.0,2.0,True
+output size,,,,,,,(5 - 3 + 2*1)/1 + 1 = 5,5.0,5.0,True
+mse,,,,,,,one of four pixels differs by 255: 255^2/4 = 16256.25,16256.25,16256.25,True
+psnr,,,,,,,10 log10(255^2 / (255^2/4)) = 10 log10 4 = 6.0206,6.0206,6.0206,True
+iou,,,,,,,"intersection 2, union 3: 2/3 = 0.6667",0.6667,0.6667,True

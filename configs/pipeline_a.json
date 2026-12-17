@@ -1,0 +1,15 @@
+{
+  "name": "Pipeline A",
+  "description": "Contrast stretching and global Otsu threshold",
+  "enhance": {
+    "method": "contrast_stretch",
+    "low": 2,
+    "high": 98
+  },
+  "detect": {
+    "method": "intensity"
+  },
+  "threshold": {
+    "method": "otsu"
+  }
+}

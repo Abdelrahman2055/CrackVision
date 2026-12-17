@@ -1,0 +1,4 @@
+true_width_px,n_images,final_iou,wide_mask_iou
+0 to 8,123,0.4627,0.3913
+8 to 15,124,0.6135,0.6041
+15 to 100,56,0.6625,0.704

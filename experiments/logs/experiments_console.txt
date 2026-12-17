@@ -1,0 +1,157 @@
+  25 of 303 images, 8 settings each
+  50 of 303 images, 8 settings each
+  75 of 303 images, 8 settings each
+  100 of 303 images, 8 settings each
+  125 of 303 images, 8 settings each
+  150 of 303 images, 8 settings each
+  175 of 303 images, 8 settings each
+  200 of 303 images, 8 settings each
+  225 of 303 images, 8 settings each
+  250 of 303 images, 8 settings each
+  275 of 303 images, 8 settings each
+  300 of 303 images, 8 settings each
+  25 of 303 images, 3 settings each
+  50 of 303 images, 3 settings each
+  75 of 303 images, 3 settings each
+  100 of 303 images, 3 settings each
+  125 of 303 images, 3 settings each
+  150 of 303 images, 3 settings each
+  175 of 303 images, 3 settings each
+  200 of 303 images, 3 settings each
+  225 of 303 images, 3 settings each
+  250 of 303 images, 3 settings each
+  275 of 303 images, 3 settings each
+  300 of 303 images, 3 settings each
+  25 of 101 images, 77 settings each
+  50 of 101 images, 77 settings each
+  75 of 101 images, 77 settings each
+  100 of 101 images, 77 settings each
+77 one-factor runs on 101 images, 326 s
+run_id pipeline                       study                                 method  n_images  development_iou  development_iou_std  processing_time_seconds
+  R001  trivial      all_development_images                                trivial       303           0.1548               0.1388                  0.00146
+  R002   simple      all_development_images                                 simple       303           0.0863               0.1113                  0.00174
+  R003     T_v1      all_development_images                                   T_v1       303           0.2812               0.2308                  0.01946
+  R004     B_v1      all_development_images                                   B_v1       303           0.0519               0.0262                  0.04119
+  R005     C_v1      all_development_images                                   C_v1       303           0.0422               0.0300                  0.14617
+  R006        A      all_development_images                                      A       303           0.0604               0.0666                  0.05552
+  R007        B      all_development_images                                      B       303           0.4494               0.1904                  0.24045
+  R008        C      all_development_images                                      C       303           0.5614               0.1930                  0.26719
+  R009        C failure_fix_all_development         add a wide line mask (sigma 8)       303           0.5362               0.1940                  0.36888
+  R010        C failure_fix_all_development                  opening after closing       303           0.5639               0.1911                  0.25688
+  R011        C failure_fix_all_development               stricter width ratio 0.6       303           0.5581               0.1865                  0.25372
+  R012        C                   reference                             Pipeline C       101           0.5604               0.1870                  0.26730
+  R013        C            smoothing_kernel                           gaussian 3x3       101           0.5625               0.1915                  0.26384
+  R014        C            smoothing_kernel                           gaussian 7x7       101           0.5533               0.1880                  0.26799
+  R015        C            smoothing_kernel                           gaussian 9x9       101           0.5486               0.1873                  0.27038
+  R016        C            smoothing_method                                   none       101           0.5216               0.2111                  0.27046
+  R017        C            smoothing_method                               mean 5x5       101           0.5493               0.1877                  0.26459
+  R018        C            smoothing_method                             median 5x5       101           0.5511               0.1909                  0.26459
+  R019        C                   cutoff_D0                         gaussian D0=30       101           0.5212               0.1886                  0.30960
+  R020        C                   cutoff_D0                         gaussian D0=60       101           0.5505               0.1893                  0.31146
+  R021        C                   cutoff_D0                         gaussian D0=90       101           0.5618               0.1878                  0.30861
+  R022        C                   cutoff_D0                        gaussian D0=120       101           0.5599               0.1945                  0.30962
+  R023        C              frequency_kind                            ideal D0=60       101           0.5386               0.1823                  0.30783
+  R024        C              frequency_kind                      butterworth D0=60       101           0.5428               0.1864                  0.30946
+  R025        C                 enhancement                                   none       101           0.5474               0.1956                  0.26689
+  R026        C                 enhancement                       contrast_stretch       101           0.5290               0.2120                  0.27486
+  R027        C                 enhancement                                    log       101           0.5563               0.1883                  0.26408
+  R028        C                 enhancement                     histogram_equalize       101           0.4201               0.2113                  0.26218
+  R029        C                 enhancement                              gamma 0.4       101           0.5628               0.1895                  0.26674
+  R030        C                 enhancement                              gamma 0.8       101           0.5554               0.1902                  0.27084
+  R031        C           background_window                              median 61       101           0.5552               0.1815                  0.25607
+  R032        C           background_window                             median 101       101           0.5600               0.1871                  0.26387
+  R033        C           background_window                             median 201       101           0.5601               0.1873                  0.27308
+  R034        C                    detector                               darkness       101           0.3626               0.2796                  0.07315
+  R035        C                    detector                                roberts       101           0.3846               0.2197                  0.07738
+  R036        C                    detector                                prewitt       101           0.4020               0.2174                  0.07604
+  R037        C                    detector                                  sobel       101           0.4034               0.2166                  0.07616
+  R038        C                    detector                              laplacian       101           0.1709               0.1775                  0.07434
+  R039        C                    detector                                    log       101           0.2323               0.1808                  0.07640
+  R040        C                  line_width                              sigma [2]       101           0.5500               0.1898                  0.16975
+  R041        C                  line_width                              sigma [4]       101           0.5336               0.1960                  0.16789
+  R042        C                  line_width                           sigma [3, 5]       101           0.5437               0.1986                  0.26832
+  R043        C                  line_width                        sigma [2, 4, 6]       101           0.5548               0.1884                  0.35714
+  R044        C                 line_length                               length 4       101           0.5480               0.1972                  0.25990
+  R045        C                 line_length                               length 9       101           0.5340               0.1891                  0.26519
+  R046        C                 line_length                              length 12       101           0.4961               0.1945                  0.26653
+  R047        C            threshold_method                             global 5.0       101           0.5424               0.2024                  0.25639
+  R048        C            threshold_method                                   otsu       101           0.3667               0.2803                  0.26812
+  R049        C            threshold_method                               adaptive       101           0.4309               0.2643                  0.27151
+  R050        C              hysteresis_low                                low 3.0       101           0.4963               0.2085                  0.27079
+  R051        C              hysteresis_low                                low 3.5       101           0.5484               0.1902                  0.26729
+  R052        C              hysteresis_low                                low 4.5       101           0.5518               0.1985                  0.26567
+  R053        C             hysteresis_high                               high 6.0       101           0.5574               0.1925                  0.26989
+  R054        C             hysteresis_high                               high 7.0       101           0.5478               0.2060                  0.26726
+  R055        C             hysteresis_high                               high 9.0       101           0.5210               0.2386                  0.26995
+  R056        C                  min_extent                               extent 0       101           0.5596               0.1882                  0.26963
+  R057        C                  min_extent                              extent 60       101           0.5537               0.1978                  0.26811
+  R058        C                  min_extent                             extent 100       101           0.5369               0.2170                  0.26470
+  R059        C                 score_ratio                              ratio 0.0       101           0.4801               0.1972                  0.26754
+  R060        C                 score_ratio                             ratio 0.15       101           0.5623               0.1866                  0.26522
+  R061        C                 score_ratio                              ratio 0.5       101           0.5448               0.1995                  0.25829
+  R062        C                width_window                              window 11       101           0.5579               0.1855                  0.25797
+  R063        C                width_window                              window 15       101           0.5608               0.1860                  0.26291
+  R064        C                width_window                              window 31       101           0.5534               0.1901                  0.26793
+  R065        C                 width_ratio                              ratio 0.4       101           0.5533               0.1938                  0.26501
+  R066        C                 width_ratio                              ratio 0.6       101           0.5573               0.1806                  0.26507
+  R067        C                 width_ratio                             ratio 0.75       101           0.5417               0.1742                  0.26565
+  R068        C                element_size                            ellipse 3x3       101           0.5600               0.1828                  0.26530
+  R069        C                element_size                            ellipse 7x7       101           0.5563               0.1921                  0.26520
+  R070        C                element_size                            ellipse 9x9       101           0.5474               0.1968                  0.26615
+  R071        C                element_size                          ellipse 13x13       101           0.5280               0.2021                  0.26708
+  R072        C               element_shape                               rect 5x5       101           0.5578               0.1896                  0.26278
+  R073        C               element_shape                              cross 5x5       101           0.5601               0.1855                  0.26046
+  R074        C            morphology_order                                   open       101           0.5466               0.1769                  0.25970
+  R075        C            morphology_order                             close_open       101           0.5619               0.1857                  0.26357
+  R076        C            morphology_order                             open_close       101           0.5524               0.1794                  0.26579
+  R077        C                   hole_area                        fill up to None       101           0.5540               0.1828                  0.25142
+  R078        C                   hole_area                        fill up to 1000       101           0.5626               0.1893                  0.26219
+  R079        C                   hole_area                     fill up to 1000000       101           0.5572               0.1884                  0.26484
+  R080        C                    ablation                          without gamma       101           0.5474               0.1956                  0.26089
+  R081        C                    ablation          without background flattening       101           0.3688               0.1837                  0.24734
+  R082        C                    ablation                      without smoothing       101           0.5216               0.2111                  0.26229
+  R083        C                    ablation frequency instead of spatial smoothing       101           0.5555               0.1908                  0.29762
+  R084        C                    ablation            Sobel instead of line masks       101           0.4034               0.2166                  0.07717
+  R085        C                    ablation              LoG instead of line masks       101           0.2323               0.1808                  0.07552
+  R086        C                    ablation               without object selection       101           0.3777               0.2007                  0.25290
+  R087        C                    ablation                 without width recovery       101           0.4860               0.1732                  0.25927
+  R088        C                    ablation                     without morphology       101           0.5468               0.1748                  0.24479
+  R089        C            noise_robustness                               gaussian        31           0.5332               0.2019                  0.27788
+  R090        C            noise_robustness                               gaussian        31           0.5331               0.2028                  0.29880
+  R091        C            noise_robustness                               gaussian        31           0.5368               0.2005                  0.27530
+  R092        C            noise_robustness                               gaussian        31           0.5330               0.2092                  0.23826
+  R093        C            noise_robustness                               gaussian        31           0.5320               0.2044                  0.24641
+  R094        C            noise_robustness                               gaussian        31           0.5313               0.2040                  0.23049
+  R095        C            noise_robustness                               gaussian        31           0.5393               0.2069                  0.26284
+  R096        C            noise_robustness                               gaussian        31           0.5372               0.2045                  0.26015
+  R097        C            noise_robustness                               gaussian        31           0.5334               0.2097                  0.26446
+  R098        C            noise_robustness                            salt_pepper        31           0.5294               0.2067                  0.24403
+  R099        C            noise_robustness                            salt_pepper        31           0.5348               0.2009                  0.24204
+  R100        C            noise_robustness                            salt_pepper        31           0.5352               0.2046                  0.24246
+  R101        C            noise_robustness                            salt_pepper        31           0.5255               0.2002                  0.28311
+  R102        C            noise_robustness                            salt_pepper        31           0.5161               0.2057                  0.27609
+  R103        C            noise_robustness                            salt_pepper        31           0.5274               0.1988                  0.25981
+  R104        C            noise_robustness                            salt_pepper        31           0.5158               0.2020                  0.26715
+  R105        C            noise_robustness                            salt_pepper        31           0.4947               0.2074                  0.27342
+  R106        C            noise_robustness                            salt_pepper        31           0.5069               0.2002                  0.28712
+      noise  level  seeds  n_images  mean_iou  std_over_seeds
+       none   0.00      1        31    0.5302          0.0000
+   gaussian   0.02      3        31    0.5344          0.0021
+   gaussian   0.05      3        31    0.5321          0.0008
+   gaussian   0.10      3        31    0.5366          0.0030
+salt_pepper   0.01      3        31    0.5332          0.0032
+salt_pepper   0.03      3        31    0.5230          0.0061
+salt_pepper   0.06      3        31    0.5058          0.0106
+ scale  gray_levels   mean    std  count
+     1          256 0.5302 0.2071     31
+     2          256 0.5315 0.2008     31
+     4          256 0.5130 0.2113     31
+     8          256 0.4671 0.2091     31
+    16          256 0.3643 0.1733     31
+     1           64 0.5347 0.2055     31
+     1           32 0.5303 0.2056     31
+     1           16 0.5297 0.2079     31
+     1            8 0.5419 0.2068     31
+     1            4 0.5446 0.2077     31
+     1            2 0.4035 0.2669     31
+Development workload finished in 383 s with 8 workers

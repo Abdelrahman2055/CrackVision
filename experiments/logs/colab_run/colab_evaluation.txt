@@ -1,0 +1,53 @@
+Trivial (127): mean IoU 0.1831, 0.7 s
+Simple (Otsu + opening): mean IoU 0.0863, 0.7 s
+Pipeline A: mean IoU 0.0629, 7.3 s
+Pipeline B: mean IoU 0.4530, 21.3 s
+Pipeline C (final): mean IoU 0.6153, 25.0 s
+Pipeline T (v1 threshold 100): mean IoU 0.3139, 2.2 s
+method            Trivial (127)  Simple (Otsu + opening)  Pipeline A  Pipeline B  Pipeline C (final)  Pipeline T (v1 threshold 100)
+n                            76                       76          76          76                  76                             76
+mean_iou                 0.1831                   0.0863      0.0629       0.453              0.6153                         0.3139
+std_iou                  0.1329                    0.068      0.0409      0.1765              0.1877                         0.1669
+median_iou               0.1387                   0.0685      0.0516      0.4667              0.6624                         0.3125
+best_iou                  0.621                    0.393      0.2328      0.7704              0.8932                         0.7872
+worst_iou                 0.011                   0.0161      0.0153         0.0              0.0557                         0.0128
+best_image            image_307                image_377   image_339   image_314           image_307                      image_314
+worst_image           image_379                image_379   image_379   image_347           image_332                      image_379
+mean_precision           0.2125                   0.0872      0.0632      0.7377              0.7764                         0.5625
+mean_recall              0.8006                   0.9285       0.942      0.5877              0.7681                         0.5465
+mean_count_error      3582.2763                 901.5658   2285.1974      3.5789             10.7105                      1391.8816
+mean_seconds             0.0003                    0.001      0.0859      0.2725              0.3211                         0.0208
+test_set_seconds          0.724                   0.6994      7.2806     21.3035             25.0338                         2.1717
+               mean    std     max
+gray           0.22   0.12    1.20
+enhanced       6.08   1.59   11.49
+smoothed       0.38   0.06    0.60
+darkness      32.04   6.51   56.84
+response     229.55  32.05  312.34
+binary         2.18   0.36    3.53
+selected       6.84   1.03    9.48
+widened        3.36   0.66    5.03
+refined       20.79   6.39   36.86
+measurement   11.80   3.62   22.40
+ image_id    iou  precision  recall  recall_after_linking                                 category            stage
+image_332 0.0557     0.0808  0.1517                0.1162 texture or joint chosen instead of crack   line detection
+image_359 0.0850     0.1454  0.1698                0.0565 texture or joint chosen instead of crack   line detection
+image_362 0.1023     0.9207  0.1032                0.0426 faint or wide crack only partly detected   line detection
+image_354 0.1189     0.4453  0.1395                0.0646 texture or joint chosen instead of crack   line detection
+image_322 0.2319     0.7930  0.2469                0.0951 faint or wide crack only partly detected   line detection
+image_345 0.2496     0.2527  0.9538                0.7112  extra dark lines, joints or stains kept object selection
+image_378 0.2518     0.2618  0.8685                0.7489  extra dark lines, joints or stains kept object selection
+image_368 0.2739     0.3151  0.6769                0.7560           crack found but drawn too wide   width recovery
+image_360 0.3427     0.3432  0.9961                0.9499           crack found but drawn too wide   width recovery
+image_379 0.3790     0.4532  0.6981                0.8044           crack found but drawn too wide   width recovery
+image_305 0.4475     0.9669  0.4545                0.3141 faint or wide crack only partly detected   line detection
+image_375 0.4498     0.4498  0.9997                0.9864           crack found but drawn too wide   width recovery
+image_350 0.4624     0.8577  0.5008                0.3779       crack found, width or ends inexact   width recovery
+image_340 0.5001     0.9021  0.5288                0.3444       crack found, width or ends inexact   width recovery
+image_374 0.5213     0.5239  0.9905                0.8944       crack found, width or ends inexact   width recovery
+image_371 0.5337     0.5450  0.9627                0.8517       crack found, width or ends inexact   width recovery
+image_316 0.5410     0.9038  0.5741                0.4710       crack found, width or ends inexact   width recovery
+image_323 0.5433     0.9565  0.5571                0.4045       crack found, width or ends inexact   width recovery
+image_370 0.5659     0.6937  0.7543                0.5215       crack found, width or ends inexact   width recovery
+image_341 0.5749     0.5831  0.9761                0.9151       crack found, width or ends inexact   width recovery
+Severity decision agrees with the reference on 64.5% of images; mean absolute area error 1.16 percentage points

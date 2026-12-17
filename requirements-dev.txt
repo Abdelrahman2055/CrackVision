@@ -1,0 +1,7 @@
+# Extra tools for running the notebooks locally and rebuilding the report.
+# Google Colab already has Jupyter, so it does not need this file.
+-r requirements.txt
+jupyter==1.1.1
+nbconvert==7.16.4
+reportlab==4.2.5
+python-pptx==1.0.2

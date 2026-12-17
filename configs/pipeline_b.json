@@ -1,0 +1,30 @@
+{
+  "name": "Pipeline B",
+  "description": "Gamma, noise removal, background flattening, oriented line masks, hysteresis edge linking",
+  "enhance": {
+    "method": "gamma",
+    "gamma": 0.6
+  },
+  "smooth": {
+    "method": "gaussian",
+    "ksize": 5
+  },
+  "flatten": {
+    "ksize": 151
+  },
+  "detect": {
+    "method": "line",
+    "sigmas": [
+      2,
+      4
+    ],
+    "length": 6,
+    "orientations": 12
+  },
+  "threshold": {
+    "method": "hysteresis",
+    "low": 4.0,
+    "high": 9.0
+  },
+  "selection": "Parameters chosen on development images 001-303 only (src/experiments.py)"
+}

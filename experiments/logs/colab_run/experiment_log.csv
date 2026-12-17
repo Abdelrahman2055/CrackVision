@@ -1,0 +1,107 @@
+run_id,date,author,pipeline,study,stage,method,parameters,random_seed,n_images,processing_time_seconds,development_iou,development_iou_std
+R001,2026-12-17,unassigned,trivial,all_development_images,all,trivial,{},none,303,0.0014,0.1548,0.1388
+R002,2026-12-17,unassigned,simple,all_development_images,all,simple,{},none,303,0.00206,0.0863,0.1113
+R003,2026-12-17,unassigned,T_v1,all_development_images,all,T_v1,{},none,303,0.0437,0.2812,0.2308
+R004,2026-12-17,unassigned,B_v1,all_development_images,all,B_v1,{},none,303,0.08806,0.0519,0.0262
+R005,2026-12-17,unassigned,C_v1,all_development_images,all,C_v1,{},none,303,0.40068,0.0422,0.03
+R006,2026-12-17,unassigned,A,all_development_images,all,A,"{""description"": ""Contrast stretching and global Otsu threshold"", ""detect"": {""method"": ""intensity""}, ""enhance"": {""high"": 98, ""low"": 2, ""method"": ""contrast_stretch""}, ""name"": ""Pipeline A"", ""threshold"": {""method"": ""otsu""}}",none,303,0.12585,0.0604,0.0666
+R007,2026-12-17,unassigned,B,all_development_images,all,B,"{""description"": ""Gamma, noise removal, background flattening, oriented line masks, hysteresis edge linking"", ""detect"": {""length"": 6, ""method"": ""line"", ""orientations"": 12, ""sigmas"": [2, 4]}, ""enhance"": {""gamma"": 0.6, ""method"": ""gamma""}, ""flatten"": {""ksize"": 151}, ""name"": ""Pipeline B"", ""selection"": ""Parameters chosen on development images 001-303 only (src/experiments.py)"", ""smooth"": {""ksize"": 5, ""method"": ""gaussian""}, ""threshold"": {""high"": 9.0, ""low"": 4.0, ""method"": ""hysteresis""}}",none,303,0.44641,0.4494,0.1904
+R008,2026-12-17,unassigned,C,all_development_images,all,C,"{""decision"": {""area_fraction_limits"": [0.018, 0.033]}, ""description"": ""Pipeline B plus object selection, width recovery, closing, hole filling and measurement"", ""detect"": {""length"": 6, ""method"": ""line"", ""orientations"": 12, ""sigmas"": [2, 4]}, ""enhance"": {""gamma"": 0.6, ""method"": ""gamma""}, ""flatten"": {""ksize"": 151}, ""morphology"": {""hole_area"": 100, ""order"": ""close"", ""shape"": ""ellipse"", ""size"": 5}, ""name"": ""Pipeline C (final)"", ""objects"": {""min_extent"": 30, ""score_ratio"": 0.3}, ""selection"": ""Parameters chosen on development images 001-303 only (src/experiments.py)"", ""smooth"": {""ksize"": 5, ""method"": ""gaussian""}, ""threshold"": {""high"": 5.0, ""low"": 4.0, ""method"": ""hysteresis""}, ""width"": {""ratio"": 0.5, ""window"": 21}}",none,303,0.51258,0.5614,0.193
+R009,2026-12-17,unassigned,C,failure_fix_all_development,detect,add a wide line mask (sigma 8),"{""detect.sigmas"": [2, 4, 8]}",none,303,0.80456,0.5362,0.194
+R010,2026-12-17,unassigned,C,failure_fix_all_development,morphology,opening after closing,"{""morphology.order"": ""close_open""}",none,303,0.52201,0.5639,0.1911
+R011,2026-12-17,unassigned,C,failure_fix_all_development,width,stricter width ratio 0.6,"{""width.ratio"": 0.6}",none,303,0.51435,0.5581,0.1865
+R012,2026-12-17,unassigned,C,reference,all,Pipeline C,{},none,101,0.53223,0.5604,0.187
+R013,2026-12-17,unassigned,C,smoothing_kernel,smooth,gaussian 3x3,"{""smooth"": {""ksize"": 3, ""method"": ""gaussian""}}",none,101,0.52952,0.5625,0.1915
+R014,2026-12-17,unassigned,C,smoothing_kernel,smooth,gaussian 7x7,"{""smooth"": {""ksize"": 7, ""method"": ""gaussian""}}",none,101,0.53206,0.5533,0.188
+R015,2026-12-17,unassigned,C,smoothing_kernel,smooth,gaussian 9x9,"{""smooth"": {""ksize"": 9, ""method"": ""gaussian""}}",none,101,0.51588,0.5486,0.1873
+R016,2026-12-17,unassigned,C,smoothing_method,smooth,none,"{""smooth"": {""method"": ""none""}}",none,101,0.52491,0.5216,0.2111
+R017,2026-12-17,unassigned,C,smoothing_method,smooth,mean 5x5,"{""smooth"": {""method"": ""mean""}}",none,101,0.5219,0.5493,0.1877
+R018,2026-12-17,unassigned,C,smoothing_method,smooth,median 5x5,"{""smooth"": {""method"": ""median""}}",none,101,0.5201,0.5511,0.1909
+R019,2026-12-17,unassigned,C,cutoff_D0,smooth,gaussian D0=30,"{""smooth"": {""cutoff"": 30, ""kind"": ""gaussian"", ""method"": ""frequency""}}",none,101,0.56659,0.5212,0.1886
+R020,2026-12-17,unassigned,C,cutoff_D0,smooth,gaussian D0=60,"{""smooth"": {""cutoff"": 60, ""kind"": ""gaussian"", ""method"": ""frequency""}}",none,101,0.57329,0.5505,0.1893
+R021,2026-12-17,unassigned,C,cutoff_D0,smooth,gaussian D0=90,"{""smooth"": {""cutoff"": 90, ""kind"": ""gaussian"", ""method"": ""frequency""}}",none,101,0.57354,0.5618,0.1878
+R022,2026-12-17,unassigned,C,cutoff_D0,smooth,gaussian D0=120,"{""smooth"": {""cutoff"": 120, ""kind"": ""gaussian"", ""method"": ""frequency""}}",none,101,0.58386,0.5599,0.1945
+R023,2026-12-17,unassigned,C,frequency_kind,smooth,ideal D0=60,"{""smooth"": {""cutoff"": 60, ""kind"": ""ideal"", ""method"": ""frequency""}}",none,101,0.59025,0.5386,0.1823
+R024,2026-12-17,unassigned,C,frequency_kind,smooth,butterworth D0=60,"{""smooth"": {""cutoff"": 60, ""kind"": ""butterworth"", ""method"": ""frequency""}}",none,101,0.5936,0.5428,0.1864
+R025,2026-12-17,unassigned,C,enhancement,enhance,none,"{""enhance"": {""method"": ""none""}}",none,101,0.52211,0.5474,0.1956
+R026,2026-12-17,unassigned,C,enhancement,enhance,contrast_stretch,"{""enhance"": {""method"": ""contrast_stretch""}}",none,101,0.51459,0.529,0.212
+R027,2026-12-17,unassigned,C,enhancement,enhance,log,"{""enhance"": {""method"": ""log""}}",none,101,0.51651,0.5563,0.1883
+R028,2026-12-17,unassigned,C,enhancement,enhance,histogram_equalize,"{""enhance"": {""method"": ""histogram_equalize""}}",none,101,0.49175,0.4201,0.2113
+R029,2026-12-17,unassigned,C,enhancement,enhance,gamma 0.4,"{""enhance"": {""gamma"": 0.4, ""method"": ""gamma""}}",none,101,0.51161,0.5628,0.1895
+R030,2026-12-17,unassigned,C,enhancement,enhance,gamma 0.8,"{""enhance"": {""gamma"": 0.8, ""method"": ""gamma""}}",none,101,0.50573,0.5554,0.1902
+R031,2026-12-17,unassigned,C,background_window,flatten,median 61,"{""flatten.ksize"": 61}",none,101,0.48571,0.5552,0.1815
+R032,2026-12-17,unassigned,C,background_window,flatten,median 101,"{""flatten.ksize"": 101}",none,101,0.4944,0.56,0.1871
+R033,2026-12-17,unassigned,C,background_window,flatten,median 201,"{""flatten.ksize"": 201}",none,101,0.52054,0.5601,0.1873
+R034,2026-12-17,unassigned,C,detector,detect,darkness,"{""detect"": {""method"": ""darkness""}}",none,101,0.14831,0.3626,0.2796
+R035,2026-12-17,unassigned,C,detector,detect,roberts,"{""detect"": {""method"": ""roberts""}}",none,101,0.15657,0.3846,0.2197
+R036,2026-12-17,unassigned,C,detector,detect,prewitt,"{""detect"": {""method"": ""prewitt""}}",none,101,0.15922,0.402,0.2174
+R037,2026-12-17,unassigned,C,detector,detect,sobel,"{""detect"": {""method"": ""sobel""}}",none,101,0.15921,0.4034,0.2166
+R038,2026-12-17,unassigned,C,detector,detect,laplacian,"{""detect"": {""method"": ""laplacian""}}",none,101,0.15193,0.1709,0.1775
+R039,2026-12-17,unassigned,C,detector,detect,log,"{""detect"": {""method"": ""log""}}",none,101,0.15248,0.2323,0.1808
+R040,2026-12-17,unassigned,C,line_width,detect,sigma [2],"{""detect.sigmas"": [2]}",none,101,0.33587,0.55,0.1898
+R041,2026-12-17,unassigned,C,line_width,detect,sigma [4],"{""detect.sigmas"": [4]}",none,101,0.33074,0.5336,0.196
+R042,2026-12-17,unassigned,C,line_width,detect,"sigma [3, 5]","{""detect.sigmas"": [3, 5]}",none,101,0.52068,0.5437,0.1986
+R043,2026-12-17,unassigned,C,line_width,detect,"sigma [2, 4, 6]","{""detect.sigmas"": [2, 4, 6]}",none,101,0.70575,0.5548,0.1884
+R044,2026-12-17,unassigned,C,line_length,detect,length 4,"{""detect.length"": 4}",none,101,0.5115,0.548,0.1972
+R045,2026-12-17,unassigned,C,line_length,detect,length 9,"{""detect.length"": 9}",none,101,0.511,0.534,0.1891
+R046,2026-12-17,unassigned,C,line_length,detect,length 12,"{""detect.length"": 12}",none,101,0.51916,0.4961,0.1945
+R047,2026-12-17,unassigned,C,threshold_method,threshold,global 5.0,"{""threshold"": {""low"": 5.0, ""method"": ""global""}}",none,101,0.50693,0.5424,0.2024
+R048,2026-12-17,unassigned,C,threshold_method,threshold,otsu,"{""threshold"": {""method"": ""otsu""}}",none,101,0.53127,0.3667,0.2803
+R049,2026-12-17,unassigned,C,threshold_method,threshold,adaptive,"{""threshold"": {""method"": ""adaptive""}}",none,101,0.53484,0.4309,0.2643
+R050,2026-12-17,unassigned,C,hysteresis_low,threshold,low 3.0,"{""threshold.low"": 3.0}",none,101,0.52422,0.4963,0.2085
+R051,2026-12-17,unassigned,C,hysteresis_low,threshold,low 3.5,"{""threshold.low"": 3.5}",none,101,0.51923,0.5484,0.1902
+R052,2026-12-17,unassigned,C,hysteresis_low,threshold,low 4.5,"{""threshold.low"": 4.5}",none,101,0.50474,0.5518,0.1985
+R053,2026-12-17,unassigned,C,hysteresis_high,threshold,high 6.0,"{""threshold.high"": 6.0}",none,101,0.50054,0.5574,0.1925
+R054,2026-12-17,unassigned,C,hysteresis_high,threshold,high 7.0,"{""threshold.high"": 7.0}",none,101,0.50902,0.5478,0.206
+R055,2026-12-17,unassigned,C,hysteresis_high,threshold,high 9.0,"{""threshold.high"": 9.0}",none,101,0.51546,0.521,0.2386
+R056,2026-12-17,unassigned,C,min_extent,objects,extent 0,"{""objects.min_extent"": 0}",none,101,0.51784,0.5596,0.1882
+R057,2026-12-17,unassigned,C,min_extent,objects,extent 60,"{""objects.min_extent"": 60}",none,101,0.53217,0.5537,0.1978
+R058,2026-12-17,unassigned,C,min_extent,objects,extent 100,"{""objects.min_extent"": 100}",none,101,0.52295,0.5369,0.217
+R059,2026-12-17,unassigned,C,score_ratio,objects,ratio 0.0,"{""objects.score_ratio"": 0.0}",none,101,0.52397,0.4801,0.1972
+R060,2026-12-17,unassigned,C,score_ratio,objects,ratio 0.15,"{""objects.score_ratio"": 0.15}",none,101,0.52046,0.5623,0.1866
+R061,2026-12-17,unassigned,C,score_ratio,objects,ratio 0.5,"{""objects.score_ratio"": 0.5}",none,101,0.50817,0.5448,0.1995
+R062,2026-12-17,unassigned,C,width_window,width,window 11,"{""width.window"": 11}",none,101,0.51072,0.5579,0.1855
+R063,2026-12-17,unassigned,C,width_window,width,window 15,"{""width.window"": 15}",none,101,0.51951,0.5608,0.186
+R064,2026-12-17,unassigned,C,width_window,width,window 31,"{""width.window"": 31}",none,101,0.52227,0.5534,0.1901
+R065,2026-12-17,unassigned,C,width_ratio,width,ratio 0.4,"{""width.ratio"": 0.4}",none,101,0.509,0.5533,0.1938
+R066,2026-12-17,unassigned,C,width_ratio,width,ratio 0.6,"{""width.ratio"": 0.6}",none,101,0.51201,0.5573,0.1806
+R067,2026-12-17,unassigned,C,width_ratio,width,ratio 0.75,"{""width.ratio"": 0.75}",none,101,0.50867,0.5417,0.1742
+R068,2026-12-17,unassigned,C,element_size,morphology,ellipse 3x3,"{""morphology.size"": 3}",none,101,0.52055,0.56,0.1828
+R069,2026-12-17,unassigned,C,element_size,morphology,ellipse 7x7,"{""morphology.size"": 7}",none,101,0.51438,0.5563,0.1921
+R070,2026-12-17,unassigned,C,element_size,morphology,ellipse 9x9,"{""morphology.size"": 9}",none,101,0.52239,0.5474,0.1968
+R071,2026-12-17,unassigned,C,element_size,morphology,ellipse 13x13,"{""morphology.size"": 13}",none,101,0.52529,0.528,0.2021
+R072,2026-12-17,unassigned,C,element_shape,morphology,rect 5x5,"{""morphology.shape"": ""rect""}",none,101,0.53316,0.5578,0.1896
+R073,2026-12-17,unassigned,C,element_shape,morphology,cross 5x5,"{""morphology.shape"": ""cross""}",none,101,0.52125,0.5601,0.1855
+R074,2026-12-17,unassigned,C,morphology_order,morphology,open,"{""morphology.order"": ""open""}",none,101,0.51684,0.5466,0.1769
+R075,2026-12-17,unassigned,C,morphology_order,morphology,close_open,"{""morphology.order"": ""close_open""}",none,101,0.51378,0.5619,0.1857
+R076,2026-12-17,unassigned,C,morphology_order,morphology,open_close,"{""morphology.order"": ""open_close""}",none,101,0.5078,0.5524,0.1794
+R077,2026-12-17,unassigned,C,hole_area,morphology,fill up to None,"{""morphology.hole_area"": null}",none,101,0.4769,0.554,0.1828
+R078,2026-12-17,unassigned,C,hole_area,morphology,fill up to 1000,"{""morphology.hole_area"": 1000}",none,101,0.51293,0.5626,0.1893
+R079,2026-12-17,unassigned,C,hole_area,morphology,fill up to 1000000,"{""morphology.hole_area"": 1000000}",none,101,0.51068,0.5572,0.1884
+R080,2026-12-17,unassigned,C,ablation,enhance,without gamma,"{""enhance"": {""method"": ""none""}}",none,101,0.49906,0.5474,0.1956
+R081,2026-12-17,unassigned,C,ablation,flatten,without background flattening,"{""flatten"": null}",none,101,0.4691,0.3688,0.1837
+R082,2026-12-17,unassigned,C,ablation,smooth,without smoothing,"{""smooth"": {""method"": ""none""}}",none,101,0.50213,0.5216,0.2111
+R083,2026-12-17,unassigned,C,ablation,smooth,frequency instead of spatial smoothing,"{""smooth"": {""cutoff"": 74, ""kind"": ""gaussian"", ""method"": ""frequency""}}",none,101,0.57003,0.5555,0.1908
+R084,2026-12-17,unassigned,C,ablation,detect,Sobel instead of line masks,"{""detect"": {""method"": ""sobel""}}",none,101,0.16271,0.4034,0.2166
+R085,2026-12-17,unassigned,C,ablation,detect,LoG instead of line masks,"{""detect"": {""method"": ""log""}}",none,101,0.15166,0.2323,0.1808
+R086,2026-12-17,unassigned,C,ablation,objects,without object selection,"{""objects"": null}",none,101,0.51496,0.3777,0.2007
+R087,2026-12-17,unassigned,C,ablation,width,without width recovery,"{""width"": null}",none,101,0.51832,0.486,0.1732
+R088,2026-12-17,unassigned,C,ablation,morphology,without morphology,"{""morphology"": null}",none,101,0.48624,0.5468,0.1748
+R089,2026-12-17,unassigned,C,noise_robustness,input,gaussian,"{""level"": 0.02}",11,31,0.57735,0.5332,0.2019
+R090,2026-12-17,unassigned,C,noise_robustness,input,gaussian,"{""level"": 0.02}",22,31,0.51496,0.5331,0.2028
+R091,2026-12-17,unassigned,C,noise_robustness,input,gaussian,"{""level"": 0.02}",33,31,0.51552,0.5368,0.2005
+R092,2026-12-17,unassigned,C,noise_robustness,input,gaussian,"{""level"": 0.05}",11,31,0.55662,0.533,0.2092
+R093,2026-12-17,unassigned,C,noise_robustness,input,gaussian,"{""level"": 0.05}",22,31,0.43534,0.532,0.2044
+R094,2026-12-17,unassigned,C,noise_robustness,input,gaussian,"{""level"": 0.05}",33,31,0.55246,0.5313,0.204
+R095,2026-12-17,unassigned,C,noise_robustness,input,gaussian,"{""level"": 0.1}",11,31,0.44491,0.5393,0.2069
+R096,2026-12-17,unassigned,C,noise_robustness,input,gaussian,"{""level"": 0.1}",22,31,0.54194,0.5372,0.2045
+R097,2026-12-17,unassigned,C,noise_robustness,input,gaussian,"{""level"": 0.1}",33,31,0.54311,0.5334,0.2097
+R098,2026-12-17,unassigned,C,noise_robustness,input,salt_pepper,"{""level"": 0.01}",11,31,0.45075,0.5294,0.2067
+R099,2026-12-17,unassigned,C,noise_robustness,input,salt_pepper,"{""level"": 0.01}",22,31,0.56557,0.5348,0.2009
+R100,2026-12-17,unassigned,C,noise_robustness,input,salt_pepper,"{""level"": 0.01}",33,31,0.44241,0.5352,0.2046
+R101,2026-12-17,unassigned,C,noise_robustness,input,salt_pepper,"{""level"": 0.03}",11,31,0.56295,0.5255,0.2002
+R102,2026-12-17,unassigned,C,noise_robustness,input,salt_pepper,"{""level"": 0.03}",22,31,0.44638,0.5161,0.2057
+R103,2026-12-17,unassigned,C,noise_robustness,input,salt_pepper,"{""level"": 0.03}",33,31,0.54745,0.5274,0.1988
+R104,2026-12-17,unassigned,C,noise_robustness,input,salt_pepper,"{""level"": 0.06}",11,31,0.51687,0.5158,0.202
+R105,2026-12-17,unassigned,C,noise_robustness,input,salt_pepper,"{""level"": 0.06}",22,31,0.46574,0.4947,0.2074
+R106,2026-12-17,unassigned,C,noise_robustness,input,salt_pepper,"{""level"": 0.06}",33,31,0.56344,0.5069,0.2002

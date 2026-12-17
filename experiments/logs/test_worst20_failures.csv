@@ -1,0 +1,21 @@
+image_id,iou,precision,recall,recall_after_linking,category,stage,visual_group,visual_note
+image_332,0.0557,0.0808,0.1517,0.1162,texture or joint chosen instead of crack,line detection,reference mask misaligned,The pipeline follows the visible crack; the reference outline is shifted below and to the right of it.
+image_359,0.085,0.1454,0.1698,0.0565,texture or joint chosen instead of crack,line detection,wide crack in coarse texture,The wide shallow crack is missed and the dark rims of white stones are kept.
+image_362,0.1023,0.9207,0.1032,0.0426,faint or wide crack only partly detected,line detection,wide crack in coarse texture,Only two fragments of a crack about 60 pixels wide respond to the narrow line masks.
+image_354,0.1189,0.4453,0.1395,0.0646,texture or joint chosen instead of crack,line detection,wide crack in coarse texture,The crack is as dark as the surrounding aggregate; small dark specks are kept instead.
+image_322,0.2319,0.793,0.2469,0.0951,faint or wide crack only partly detected,line detection,wide crack in coarse texture,Fragments inside a wide crack are found but not joined.
+image_345,0.2496,0.2527,0.9538,0.7112,"extra dark lines, joints or stains kept",object selection,texture network kept,The thin crack is found; a peeling patch at lower left gives a line network that is kept too.
+image_378,0.2518,0.2618,0.8685,0.7489,"extra dark lines, joints or stains kept",object selection,uneven lighting and wet joint,Deep shadow and wet joints; the mask is far wider than the thin reference.
+image_368,0.2739,0.3151,0.6769,0.756,crack found but drawn too wide,width recovery,width too large,A soft shadow next to the thin crack is included by width recovery.
+image_360,0.3427,0.3432,0.9961,0.9499,crack found but drawn too wide,width recovery,width too large,The crack is followed along its whole length but drawn about three times too wide.
+image_379,0.379,0.4532,0.6981,0.8044,crack found but drawn too wide,width recovery,low contrast,Thin crack on a dark surface; two faint branches are missed.
+image_305,0.4475,0.9669,0.4545,0.3141,faint or wide crack only partly detected,line detection,wide crack in coarse texture,The right half of a wide crack is missed.
+image_375,0.4498,0.4498,0.9997,0.9864,crack found but drawn too wide,width recovery,width too large,Thin crack followed completely; short side spurs widen the mask.
+image_350,0.4624,0.8577,0.5008,0.3779,"crack found, width or ends inexact",width recovery,reference mask misaligned,The reference outline runs beside the dark line at the top of the image.
+image_340,0.5001,0.9021,0.5288,0.3444,"crack found, width or ends inexact",width recovery,wide crack in coarse texture,The middle of the crack is filled with debris and is missed.
+image_374,0.5213,0.5239,0.9905,0.8944,"crack found, width or ends inexact",width recovery,width too large,Thin crack followed completely; spurs at bright scratches.
+image_371,0.5337,0.545,0.9627,0.8517,"crack found, width or ends inexact",width recovery,width too large,Thin crack followed completely; dark pits next to it are joined.
+image_316,0.541,0.9038,0.5741,0.471,"crack found, width or ends inexact",width recovery,width inexact,Shifted by a few pixels along the lower edge.
+image_323,0.5433,0.9565,0.5571,0.4045,"crack found, width or ends inexact",width recovery,width inexact,Only the dark core is marked; the reference includes the crumbled edge.
+image_370,0.5659,0.6937,0.7543,0.5215,"crack found, width or ends inexact",width recovery,width inexact,Crumbled lower end is missed and some spurs are added.
+image_341,0.5749,0.5831,0.9761,0.9151,"crack found, width or ends inexact",width recovery,width too large,Crack followed completely; small spurs on both sides.

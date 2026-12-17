@@ -1,0 +1,5 @@
+      height  width    min     max    mean    std  illumination_range  noise_sigma  crack_contrast  crack_percent
+mean   512.0  512.0   13.3  253.24  150.56  30.16               44.04        12.18           59.41           2.99
+min    512.0  512.0    0.0  211.00   94.55   5.64                4.86         1.08            9.53           0.40
+max    512.0  512.0  119.0  255.00  179.54  58.07              158.33        33.58          144.92          15.01
+Figures written to experiments/figures/
