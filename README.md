@@ -129,8 +129,3 @@ A Multi-Task Pixel-Level Crack Dataset from Urban Infrastructure in Vietnam*, Ze
 <https://doi.org/10.5281/zenodo.21193945>. Licence: CC BY 4.0. 379 photos of 512 x 512 pixels,
 each with a pixel mask. Development: image_001 to image_303. Test: image_304 to image_379.
 
-## AI assistance
-
-AI tools helped write the code, the experiments, the documentation and the report, including
-the design of Pipelines B and C. The team is responsible for understanding, running and
-checking every line before the defense.
