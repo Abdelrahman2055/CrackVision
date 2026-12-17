@@ -37,11 +37,11 @@
 
 ## Who should study which module
 
-| Role | Files | NumPy implementations to explain |
-|---|---|---|
-| 1. Tech lead | `pipeline.py`, `configs/`, `run_pipeline.py` | `convolution_2d`, `output_size` |
-| 2. Data and baselines | `data.py`, `metrics.py`, `baselines.py` | `rgb_to_gray`, `fixed_threshold` |
-| 3. Enhancement | `enhancement.py` | `histogram_equalize`, `mean_filter` |
-| 4. Restoration and frequency | `restoration.py`, `frequency.py` | `median_filter`, `alpha_trimmed`, `dft2`, `butterworth_lowpass` |
-| 5. Segmentation | `segmentation.py` | `sobel_magnitude`, `otsu_threshold`, `hysteresis` |
-| 6. Morphology and evaluation | `morphology.py`, `evaluate.py`, `app/` | `erode`, `dilate`, `fill_holes`, `label_components` |
+| Member | Role | Files | NumPy implementations to explain |
+|---|---|---|---|
+| Sohaib Ahmed Yahya | Team leader and coordination | pipeline.py, run_pipeline.py, configs/ | convolution_2d, output_size |
+| Abdelrahman Mohamed Ibrahim | Dataset and image enhancement | data.py, baselines.py, enhancement.py | rgb_to_gray, fixed_threshold, histogram_equalize, mean_filter |
+| Abdelrahman Ibrahim Abdelbary | Restoration and frequency domain | restoration.py, frequency.py | median_filter, alpha_trimmed, dft2, butterworth_lowpass |
+| Youssef Medhat | Image segmentation | segmentation.py | sobel_magnitude, otsu_threshold, hysteresis |
+| Abdelrahman Mohamed Mostafa | Morphology and measurement | morphology.py | erode, dilate |
+| Esraa Gamal | Evaluation and documentation | metrics.py, evaluate.py, figures.py, app/ | fill_holes, label_components |

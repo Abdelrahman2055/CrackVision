@@ -3,6 +3,7 @@
 Both files come from the same slide list, and every result is read from experiments/logs/.
 Run: python report/build_slides.py     (needs requirements-dev.txt)
 """
+import json
 import base64
 import html
 import re
@@ -16,6 +17,7 @@ from pptx.enum.shapes import MSO_SHAPE
 from pptx.util import Pt
 
 ROOT = Path(__file__).resolve().parents[1]
+TEAM = json.loads((ROOT / "report" / "team.json").read_text(encoding="utf-8"))
 LOGS, FIGURES = ROOT / "experiments" / "logs", ROOT / "experiments" / "figures"
 NAVY, PANEL, TEAL, WHITE, MUTED, ORANGE = ("0C1D30", "143048", "24BEB1", "F4F8FA", "A0B4C2",
                                            "FFA753")
@@ -208,7 +210,9 @@ def build_pptx(slides):
         text(slide, 40, 24, 800, 22, item["kicker"].upper(), 12, TEAL, True)
         if first:
             text(slide, 40, 290, 380, 80, item["lead"], 18, MUTED)
-            text(slide, 40, 440, 400, 30, "[Team member names]", 16, ORANGE)
+            for k, member in enumerate(TEAM):
+                text(slide, 40 + 440 * (k // 3), 446 + 22 * (k % 3), 430, 22,
+                     f"{member['name']}  |  {member['role']}", 13, ORANGE)
             picture(slide, item["picture"], 455, 175, 470, 260)
         elif "lead" in item:
             text(slide, 40, 106, 880, 30, item["lead"], 16, MUTED)
@@ -254,6 +258,10 @@ def build_html(slides):
                  f'<{tag}>{e(item["title"])}</{tag}>']
         if "lead" in item:
             parts.append(f"<p>{e(item['lead'])}</p>")
+        if number == 1:
+            parts.append('<p class="orange" style="font-size:clamp(12px,1.2vw,17px)">'
+                         + "<br>".join(e(f"{m['name']} | {m['role']}") for m in TEAM)
+                         + "</p>")
         if "cards" in item:
             cards = "".join(f'<div class="card"><strong>{e(a)}</strong>'
                             f"<span>{e(b)}</span></div>"

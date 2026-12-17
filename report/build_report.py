@@ -3,6 +3,7 @@
 Every result is read from experiments/logs/, so the report always matches the repository.
 Run: python report/build_report.py     (needs requirements-dev.txt)
 """
+import json
 import re
 import sys
 from pathlib import Path
@@ -19,6 +20,7 @@ from reportlab.platypus import (BaseDocTemplate, Frame, FrameBreak, Image, KeepT
                                 TableStyle)
 
 ROOT = Path(__file__).resolve().parents[1]
+TEAM = json.loads((ROOT / "report" / "team.json").read_text(encoding="utf-8"))
 sys.path.insert(0, str(ROOT))
 from src.pipeline import load_config  # noqa: E402
 
@@ -614,20 +616,14 @@ def deployment_and_rest(r, d):
            "images we inspected. Future work is a mask width chosen per image, a rule that "
            "separates straight joints from cracks, and a test on photographs without cracks.")
     r.section("Team contributions and use of AI tools")
-    r.table("team", "Team contributions. To be completed by the team before submission.",
-            ["Member", "Work package", "Files", "Runs"],
-            [["[name]", w, f, ""] for w, f in (
-                ("1. Tech lead", "pipeline.py, configs/"),
-                ("2. Data, baselines", "data.py, metrics.py, baselines.py"),
-                ("3. Enhancement", "enhancement.py"),
-                ("4. Restoration, frequency", "restoration.py, frequency.py"),
-                ("5. Segmentation", "segmentation.py"),
-                ("6. Morphology, evaluation", "morphology.py, evaluate.py, app/"))],
-            [0.17, 0.31, 0.39, 0.13])
-    r.text("@tab_team@ lists the work packages. AI tools, which the course instructor "
-           "allowed for this project, helped write the code, run the experiments and "
-           "draft this report, including the design of Pipelines B and C. The team is "
-           "responsible for all of it.")
+    r.table("team", "Team members, work packages, and the files and runs each member is "
+            "responsible for.", ["Member (ID)", "Work package", "Files", "Runs"],
+            [[f"{m['name']} ({m['id']})", m["role"], m["files"], m["runs"]] for m in TEAM],
+            [0.28, 0.25, 0.27, 0.20])
+    r.text("@tab_team@ lists the work packages. Run numbers refer to the experiment log. AI "
+           "tools, which the course instructor allowed for this project, helped write the "
+           "code, run the experiments and draft this report, including the design of "
+           "Pipelines B and C. The team is responsible for all of it.")
     r.flow.append(Paragraph("REFERENCES", HEAD))
     references = [
         "CSE281 Digital Image Processing Course Project Specification, Alamein International "
@@ -673,10 +669,12 @@ def build():
     document = BaseDocTemplate(str(ROOT / "report" / "technical_report.pdf"), pagesize=A4,
                                title="Segmentation and Measurement of Concrete Cracks",
                                author="CSE281 project team", pageTemplates=[first_page, later])
+    names = ", ".join(m["name"] for m in TEAM[:3]) + ",<br/>" + ", ".join(
+        m["name"] for m in TEAM[3:])
     heading = [Paragraph("Segmentation and Measurement of Concrete Cracks with Classical "
                          "Image "
                          "Processing", TITLE), Spacer(1, 4),
-               Paragraph("[Team member names and IDs, to be completed by the team]<br/>CSE281 "
+               Paragraph(names + "<br/>CSE281 "
                          "Digital Image Processing, Alamein International University", AUTHOR),
                NextPageTemplate("later"), FrameBreak()]
     document.build(heading + r.finish())
