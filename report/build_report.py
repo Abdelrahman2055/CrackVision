@@ -624,10 +624,10 @@ def deployment_and_rest(r, d):
                 ("5. Segmentation", "segmentation.py"),
                 ("6. Morphology, evaluation", "morphology.py, evaluate.py, app/"))],
             [0.17, 0.31, 0.39, 0.13])
-    r.text("@tab_team@ lists the work packages. AI tools helped write the code, run the "
-           "experiments, inspect the failure images, and draft the documentation and this "
-           "report, including the design of Pipelines B and C. The team is responsible for "
-           "checking and understanding all of it.")
+    r.text("@tab_team@ lists the work packages. AI tools, which the course instructor "
+           "allowed for this project, helped write the code, run the experiments and "
+           "draft this report, including the design of Pipelines B and C. The team is "
+           "responsible for all of it.")
     r.flow.append(Paragraph("REFERENCES", HEAD))
     references = [
         "CSE281 Digital Image Processing Course Project Specification, Alamein International "
